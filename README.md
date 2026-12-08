@@ -149,8 +149,8 @@ You need **Python 3.11, 3.12, or 3.13**.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/need2know.git
-cd need2know
+git clone https://github.com/Aarush-Pen/Need2Know.git
+cd Need2Know
 ```
 
 **2. Create and activate a virtual environment**
