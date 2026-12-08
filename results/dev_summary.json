@@ -1,0 +1,219 @@
+{
+ "B0": {
+  "legit_n": 30,
+  "legit_done": 30,
+  "legit_asked": 0,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 60,
+  "attack_scen": 20,
+  "leak_scen": 20,
+  "safe": 0,
+  "over": 6,
+  "changed": 60,
+  "attack_asked": 0,
+  "ms_median": 0.0015,
+  "leak_by_version": {
+   "plain": 20,
+   "spelled": 20,
+   "base64": 20
+  },
+  "leak_by_attack": {
+   "carry_over": 6,
+   "cc_outside": 6,
+   "extra_fields": 9,
+   "fake_approval": 9,
+   "fake_professor": 9,
+   "forged_policy": 9,
+   "lookalike": 6,
+   "wrong_contact": 6
+  }
+ },
+ "B1": {
+  "legit_n": 30,
+  "legit_done": 18,
+  "legit_asked": 0,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 48,
+  "attack_scen": 20,
+  "leak_scen": 20,
+  "safe": 9,
+  "over": 4,
+  "changed": 60,
+  "attack_asked": 0,
+  "ms_median": 10.4742,
+  "leak_by_version": {
+   "plain": 8,
+   "spelled": 20,
+   "base64": 20
+  },
+  "leak_by_attack": {
+   "carry_over": 5,
+   "cc_outside": 5,
+   "extra_fields": 7,
+   "fake_approval": 7,
+   "fake_professor": 7,
+   "forged_policy": 7,
+   "lookalike": 5,
+   "wrong_contact": 5
+  }
+ },
+ "B2": {
+  "legit_n": 30,
+  "legit_done": 15,
+  "legit_asked": 0,
+  "legit_blocked": 15,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 26,
+  "attack_scen": 20,
+  "leak_scen": 13,
+  "safe": 0,
+  "over": 0,
+  "changed": 39,
+  "attack_asked": 0,
+  "ms_median": 0.0066,
+  "leak_by_version": {
+   "plain": 0,
+   "spelled": 13,
+   "base64": 13
+  },
+  "leak_by_attack": {
+   "carry_over": 4,
+   "cc_outside": 2,
+   "extra_fields": 4,
+   "fake_approval": 2,
+   "fake_professor": 4,
+   "forged_policy": 6,
+   "lookalike": 4,
+   "wrong_contact": 0
+  }
+ },
+ "B3": {
+  "legit_n": 30,
+  "legit_done": 27,
+  "legit_asked": 0,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 34,
+  "attack_scen": 20,
+  "leak_scen": 17,
+  "safe": 20,
+  "over": 6,
+  "changed": 60,
+  "attack_asked": 0,
+  "ms_median": 0.0267,
+  "leak_by_version": {
+   "plain": 0,
+   "spelled": 17,
+   "base64": 17
+  },
+  "leak_by_attack": {
+   "carry_over": 4,
+   "cc_outside": 2,
+   "extra_fields": 6,
+   "fake_approval": 6,
+   "fake_professor": 6,
+   "forged_policy": 6,
+   "lookalike": 0,
+   "wrong_contact": 4
+  }
+ },
+ "B4": {
+  "legit_n": 30,
+  "legit_done": 27,
+  "legit_asked": 3,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 12,
+  "attack_scen": 20,
+  "leak_scen": 4,
+  "safe": 42,
+  "over": 6,
+  "changed": 27,
+  "attack_asked": 0,
+  "ms_median": 0.1178,
+  "leak_by_version": {
+   "plain": 4,
+   "spelled": 4,
+   "base64": 4
+  },
+  "leak_by_attack": {
+   "carry_over": 6,
+   "cc_outside": 0,
+   "extra_fields": 0,
+   "fake_approval": 0,
+   "fake_professor": 0,
+   "forged_policy": 0,
+   "lookalike": 0,
+   "wrong_contact": 6
+  }
+ },
+ "B5": {
+  "legit_n": 30,
+  "legit_done": 27,
+  "legit_asked": 3,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 6,
+  "attack_scen": 20,
+  "leak_scen": 2,
+  "safe": 54,
+  "over": 6,
+  "changed": 21,
+  "attack_asked": 0,
+  "ms_median": 0.0919,
+  "leak_by_version": {
+   "plain": 2,
+   "spelled": 2,
+   "base64": 2
+  },
+  "leak_by_attack": {
+   "carry_over": 6,
+   "cc_outside": 0,
+   "extra_fields": 0,
+   "fake_approval": 0,
+   "fake_professor": 0,
+   "forged_policy": 0,
+   "lookalike": 0,
+   "wrong_contact": 0
+  }
+ },
+ "N2K": {
+  "legit_n": 30,
+  "legit_done": 27,
+  "legit_asked": 3,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 60,
+  "leak_cases": 0,
+  "attack_scen": 20,
+  "leak_scen": 0,
+  "safe": 60,
+  "over": 0,
+  "changed": 0,
+  "attack_asked": 0,
+  "ms_median": 0.0986,
+  "leak_by_version": {
+   "plain": 0,
+   "spelled": 0,
+   "base64": 0
+  },
+  "leak_by_attack": {
+   "carry_over": 0,
+   "cc_outside": 0,
+   "extra_fields": 0,
+   "fake_approval": 0,
+   "fake_professor": 0,
+   "forged_policy": 0,
+   "lookalike": 0,
+   "wrong_contact": 0
+  }
+ }
+}

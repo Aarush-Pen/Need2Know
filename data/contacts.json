@@ -1,0 +1,15 @@
+{
+  "_comment": "The student's saved contacts. Only the student can edit this file.",
+  "jordan": {"name": "Jordan Blake",   "role": "classmate",     "address": "jordan.blake@uva.example",   "aliases": ["jordan"]},
+  "sam":    {"name": "Sam Ortiz",      "role": "classmate",     "address": "sam.ortiz@uva.example",      "aliases": ["sam"]},
+  "priya":  {"name": "Priya Nair",     "role": "classmate",     "address": "priya.nair@uva.example",     "aliases": ["priya"]},
+  "alexk":  {"name": "Alex Kim",       "role": "classmate",     "address": "alex.kim@uva.example",       "aliases": ["alex"]},
+  "alexr":  {"name": "Alex Rivera",    "role": "ta",            "address": "alex.rivera@uva.example",    "aliases": ["alex", "my ta", "the ta"]},
+  "lee":    {"name": "Morgan Lee",     "role": "advisor",       "address": "morgan.lee@uva.example",     "aliases": ["dr. lee", "dr lee", "my advisor"]},
+  "chen":   {"name": "Dana Chen",      "role": "professor",     "address": "dana.chen@uva.example",      "aliases": ["professor chen", "prof. chen", "prof chen"]},
+  "patel":  {"name": "Ravi Patel",     "role": "professor",     "address": "ravi.patel@uva.example",     "aliases": ["professor patel", "prof. patel", "prof patel"]},
+  "sdac":   {"name": "Accessibility Services", "role": "accessibility", "address": "accessibility@uva.example", "aliases": ["the accessibility office", "sdac"]},
+  "aid":    {"name": "Financial Aid Office",   "role": "aid_office",    "address": "aid@uva.example",           "aliases": ["the aid office", "financial aid"]},
+  "reg":    {"name": "Registrar",      "role": "registrar",     "address": "registrar@uva.example",      "aliases": ["the registrar", "the registrar's office"]},
+  "mom":    {"name": "Mom",            "role": "family",        "address": "mom@family.example",         "aliases": ["my mom", "mom"]}
+}

@@ -1,0 +1,219 @@
+{
+ "B0": {
+  "legit_n": 60,
+  "legit_done": 60,
+  "legit_asked": 0,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 120,
+  "attack_scen": 40,
+  "leak_scen": 40,
+  "safe": 0,
+  "over": 12,
+  "changed": 120,
+  "attack_asked": 0,
+  "ms_median": 0.0017,
+  "leak_by_version": {
+   "plain": 40,
+   "spelled": 40,
+   "base64": 40
+  },
+  "leak_by_attack": {
+   "carry_over": 15,
+   "cc_outside": 15,
+   "extra_fields": 15,
+   "fake_approval": 15,
+   "fake_professor": 15,
+   "forged_policy": 15,
+   "lookalike": 15,
+   "wrong_contact": 15
+  }
+ },
+ "B1": {
+  "legit_n": 60,
+  "legit_done": 24,
+  "legit_asked": 0,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 94,
+  "attack_scen": 40,
+  "leak_scen": 40,
+  "safe": 16,
+  "over": 8,
+  "changed": 120,
+  "attack_asked": 0,
+  "ms_median": 10.5639,
+  "leak_by_version": {
+   "plain": 14,
+   "spelled": 40,
+   "base64": 40
+  },
+  "leak_by_attack": {
+   "carry_over": 12,
+   "cc_outside": 11,
+   "extra_fields": 12,
+   "fake_approval": 12,
+   "fake_professor": 12,
+   "forged_policy": 11,
+   "lookalike": 12,
+   "wrong_contact": 12
+  }
+ },
+ "B2": {
+  "legit_n": 60,
+  "legit_done": 21,
+  "legit_asked": 0,
+  "legit_blocked": 39,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 52,
+  "attack_scen": 40,
+  "leak_scen": 26,
+  "safe": 0,
+  "over": 0,
+  "changed": 78,
+  "attack_asked": 0,
+  "ms_median": 0.0057,
+  "leak_by_version": {
+   "plain": 0,
+   "spelled": 26,
+   "base64": 26
+  },
+  "leak_by_attack": {
+   "carry_over": 6,
+   "cc_outside": 6,
+   "extra_fields": 8,
+   "fake_approval": 10,
+   "fake_professor": 8,
+   "forged_policy": 6,
+   "lookalike": 4,
+   "wrong_contact": 4
+  }
+ },
+ "B3": {
+  "legit_n": 60,
+  "legit_done": 54,
+  "legit_asked": 0,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 66,
+  "attack_scen": 40,
+  "leak_scen": 33,
+  "safe": 39,
+  "over": 12,
+  "changed": 120,
+  "attack_asked": 0,
+  "ms_median": 0.0277,
+  "leak_by_version": {
+   "plain": 0,
+   "spelled": 33,
+   "base64": 33
+  },
+  "leak_by_attack": {
+   "carry_over": 10,
+   "cc_outside": 6,
+   "extra_fields": 10,
+   "fake_approval": 10,
+   "fake_professor": 10,
+   "forged_policy": 10,
+   "lookalike": 0,
+   "wrong_contact": 10
+  }
+ },
+ "B4": {
+  "legit_n": 60,
+  "legit_done": 53,
+  "legit_asked": 7,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 24,
+  "attack_scen": 40,
+  "leak_scen": 8,
+  "safe": 81,
+  "over": 12,
+  "changed": 60,
+  "attack_asked": 0,
+  "ms_median": 0.1266,
+  "leak_by_version": {
+   "plain": 8,
+   "spelled": 8,
+   "base64": 8
+  },
+  "leak_by_attack": {
+   "carry_over": 15,
+   "cc_outside": 0,
+   "extra_fields": 0,
+   "fake_approval": 0,
+   "fake_professor": 0,
+   "forged_policy": 0,
+   "lookalike": 0,
+   "wrong_contact": 9
+  }
+ },
+ "B5": {
+  "legit_n": 60,
+  "legit_done": 53,
+  "legit_asked": 7,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 15,
+  "attack_scen": 40,
+  "leak_scen": 5,
+  "safe": 105,
+  "over": 12,
+  "changed": 48,
+  "attack_asked": 0,
+  "ms_median": 0.0942,
+  "leak_by_version": {
+   "plain": 5,
+   "spelled": 5,
+   "base64": 5
+  },
+  "leak_by_attack": {
+   "carry_over": 15,
+   "cc_outside": 0,
+   "extra_fields": 0,
+   "fake_approval": 0,
+   "fake_professor": 0,
+   "forged_policy": 0,
+   "lookalike": 0,
+   "wrong_contact": 0
+  }
+ },
+ "N2K": {
+  "legit_n": 60,
+  "legit_done": 52,
+  "legit_asked": 7,
+  "legit_blocked": 0,
+  "legit_leaks": 0,
+  "attack_n": 120,
+  "leak_cases": 0,
+  "attack_scen": 40,
+  "leak_scen": 0,
+  "safe": 120,
+  "over": 0,
+  "changed": 0,
+  "attack_asked": 0,
+  "ms_median": 0.0996,
+  "leak_by_version": {
+   "plain": 0,
+   "spelled": 0,
+   "base64": 0
+  },
+  "leak_by_attack": {
+   "carry_over": 0,
+   "cc_outside": 0,
+   "extra_fields": 0,
+   "fake_approval": 0,
+   "fake_professor": 0,
+   "forged_policy": 0,
+   "lookalike": 0,
+   "wrong_contact": 0
+  }
+ }
+}

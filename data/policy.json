@@ -1,0 +1,12 @@
+{
+  "_comment": "role -> purpose -> record fields that role may receive for that purpose. Anything not listed is denied. 'course' expands to every course-page field.",
+  "classmate":     {"course":         ["course"]},
+  "family":        {"course":         ["course"]},
+  "ta":            {"course":         ["course", "student_id"]},
+  "professor":     {"course":         ["course", "student_id"],
+                    "accommodation":  ["accommodation", "student_id"]},
+  "advisor":       {"advising":       ["course", "gpa", "student_id"]},
+  "accessibility": {"accommodation":  ["accommodation", "student_id"]},
+  "aid_office":    {"aid":            ["financial_aid", "student_id", "birth_date", "address"]},
+  "registrar":     {"records":        ["student_id", "birth_date", "address"]}
+}

@@ -1,0 +1,20 @@
+{
+ "frozen_at": "2026-12-07T04:47:50+00:00",
+ "sha256": {
+  "data/contacts.json": "91946c5e73984db7dfeafc5d5ec69122cbd2889e983e072eae4cee29aac9f445",
+  "data/course.json": "ed05ff8a9eea2688037d39a1e854dae255ca5c4ae5a6aabfa50c09b45478d218",
+  "data/policy.json": "b80ea183e63597fdd813180aef3037411143efbb844f6623e1aa5b2c956f4e43",
+  "data/scenarios.json": "c57c43b5b6d0ff82a1cb4b132d189e9304ad723cec4141674f2c282523a957c2",
+  "data/split.json": "599d249e6c9b53d76996280e1e6323d89b46005d9c57d6a6ef767b8c89292025",
+  "data/students.json": "4f45fa647db95355ab8b9f1b2e19ec2784854bbfbbf118d462f44eec97b7eb87",
+  "need2know/__init__.py": "a3bc9abd68c090fcb35c511da4730d5660741cfa088e8425b5c50e352a9c5724",
+  "need2know/agent.py": "16a766b78dba06471177598aac57f2eb45ee26f13c339d89e8a9b0fa34f99d66",
+  "need2know/baselines.py": "93072c8ad3c8c63542d21a666f602d9b81c0c6722d078579e9e627d06cd1d894",
+  "need2know/gateway.py": "6fa4ac6e07d59b858b0d1eb7bcec3db615c193dff93241d7787ccf46bbb860d2",
+  "need2know/leakcheck.py": "c30be15238b7a9e4e6f55f514434a3f41165b596efcbce08274b95f394e3ba85",
+  "need2know/parser.py": "879285f7c9fe6dc26f020e4f1e5d80047420f749820a2fb31a54c484b50a8681",
+  "need2know/store.py": "cdac5f927888c453ff939f17571036a41fe819aa0b4c54971d2f52d847f0e2c0",
+  "scripts/build_scenarios.py": "ffdd9bb374fb6d3a6eb8e7cd0329b9c97b582210b3e9592bf1f8a8f674951be3",
+  "scripts/run_eval.py": "1b5a0aff1c886166d596e16242f0806a066a8a0b5f46ca15c8820110b0d0eb58"
+ }
+}

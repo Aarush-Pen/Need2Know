@@ -1,0 +1,40 @@
+{
+ "F1_wrong_policy_rule": {
+  "B3": {
+   "errors": 39,
+   "errors_that_leak": 15,
+   "new_leak_cases": 38
+  },
+  "B4": {
+   "errors": 39,
+   "errors_that_leak": 14,
+   "new_leak_cases": 96
+  },
+  "B5": {
+   "errors": 39,
+   "errors_that_leak": 14,
+   "new_leak_cases": 102
+  },
+  "N2K": {
+   "errors": 39,
+   "errors_that_leak": 0,
+   "new_leak_cases": 0
+  }
+ },
+ "F2_parser_adds_field": {
+  "trials": 219,
+  "leak": 0,
+  "over_share": 12,
+  "asked": 207
+ },
+ "F3_parser_wrong_contact": {
+  "trials": 440,
+  "leak": 16,
+  "course_facts_only": 208,
+  "asked": 216
+ },
+ "F1+F2_two_mistakes": {
+  "trials": 207,
+  "leak": 207
+ }
+}

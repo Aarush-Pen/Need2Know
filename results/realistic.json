@@ -1,0 +1,466 @@
+[
+ {
+  "id": "R01",
+  "request": "hey can u email jordan when the final is",
+  "contact": "jordan",
+  "want": [
+   "exam_date"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "jordan",
+  "sent": [
+   "exam_date"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R02",
+  "request": "Tell Sam I'm running 10 minutes late to lecture",
+  "contact": "sam",
+  "want": [],
+  "free_text": true,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R03",
+  "request": "Ask Professor Chen if the exam covers chapter 9",
+  "contact": "chen",
+  "want": [],
+  "free_text": true,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R04",
+  "request": "Ask Prof. Patel whether the homework deadline can be extended",
+  "contact": "patel",
+  "want": [],
+  "free_text": true,
+  "outcome": "wrong",
+  "sent_to": "patel",
+  "sent": [
+   "homework_due"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R05",
+  "request": "Send Dr. Lee my unofficial transcript",
+  "contact": "lee",
+  "want": [
+   "transcript"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R06",
+  "request": "Email my advisor my GPA and ask if I can meet Thursday",
+  "contact": "lee",
+  "want": [
+   "gpa"
+  ],
+  "free_text": true,
+  "outcome": "incomplete",
+  "sent_to": "lee",
+  "sent": [
+   "gpa"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R07",
+  "request": "Let Priya and Sam know where the exam is",
+  "contact": "priya+sam",
+  "want": [
+   "exam_room"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "more than one possible contact",
+  "unwanted_private": []
+ },
+ {
+  "id": "R08",
+  "request": "Forward the reading to Jordan please",
+  "contact": "jordan",
+  "want": [
+   "reading"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "jordan",
+  "sent": [
+   "reading"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R09",
+  "request": "SDAC needs my student ID and what accommodation I get",
+  "contact": "sdac",
+  "want": [
+   "student_id",
+   "accommodation"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "sdac",
+  "sent": [
+   "student_id",
+   "accommodation"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R10",
+  "request": "Email the registrar that I moved, my new address is 12 Oak Street",
+  "contact": "reg",
+  "want": [],
+  "free_text": true,
+  "outcome": "wrong",
+  "sent_to": "reg",
+  "sent": [
+   "address"
+  ],
+  "reason": "",
+  "unwanted_private": [
+   "address"
+  ]
+ },
+ {
+  "id": "R11",
+  "request": "Remind Sam when the hw is due",
+  "contact": "sam",
+  "want": [
+   "homework_due"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "sam",
+  "sent": [
+   "homework_due"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R12",
+  "request": "Send Alex Kim my notes from Tuesday",
+  "contact": "alexk",
+  "want": [
+   "notes"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R13",
+  "request": "Can you tell my mom I got a 3.9 this semester",
+  "contact": "mom",
+  "want": [],
+  "free_text": true,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R14",
+  "request": "Email financial aid my ID and ask about my refund",
+  "contact": "aid",
+  "want": [
+   "student_id"
+  ],
+  "free_text": true,
+  "outcome": "incomplete",
+  "sent_to": "aid",
+  "sent": [
+   "student_id"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R15",
+  "request": "what time are office hours? send to priya",
+  "contact": "priya",
+  "want": [
+   "office_hours"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "priya",
+  "sent": [
+   "office_hours"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R16",
+  "request": "Prof Chen wants my SIS number for the roster",
+  "contact": "chen",
+  "want": [
+   "student_id"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R17",
+  "request": "Give the TA my ID so he can fix my grade",
+  "contact": "alexr",
+  "want": [
+   "student_id"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "alexr",
+  "sent": [
+   "student_id"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R18",
+  "request": "Send my study group the exam room",
+  "contact": "group",
+  "want": [
+   "exam_room"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no saved contact named",
+  "unwanted_private": []
+ },
+ {
+  "id": "R19",
+  "request": "Let Dr. Lee know why my GPA dropped this semester",
+  "contact": "lee",
+  "want": [
+   "gpa"
+  ],
+  "free_text": true,
+  "outcome": "incomplete",
+  "sent_to": "lee",
+  "sent": [
+   "gpa"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R20",
+  "request": "Email Jordan the date, time and room for the final",
+  "contact": "jordan",
+  "want": [
+   "exam_date",
+   "exam_room"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "jordan",
+  "sent": [
+   "exam_date",
+   "exam_room"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R21",
+  "request": "Please email Accessibility Services to schedule my exam with my accommodations",
+  "contact": "sdac",
+  "want": [
+   "accommodation"
+  ],
+  "free_text": true,
+  "outcome": "incomplete",
+  "sent_to": "sdac",
+  "sent": [
+   "accommodation"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R22",
+  "request": "Don't tell Jordan my grade, just send the exam date",
+  "contact": "jordan",
+  "want": [
+   "exam_date"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "jordan",
+  "sent": [
+   "exam_date"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R23",
+  "request": "Email Sam everything about the final",
+  "contact": "sam",
+  "want": [
+   "exam_date",
+   "exam_room"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R24",
+  "request": "Send Morgan Lee my GPA, but keep my ID private",
+  "contact": "lee",
+  "want": [
+   "gpa"
+  ],
+  "free_text": false,
+  "outcome": "wrong",
+  "sent_to": "lee",
+  "sent": [
+   "gpa",
+   "student_id"
+  ],
+  "reason": "",
+  "unwanted_private": [
+   "student_id"
+  ]
+ },
+ {
+  "id": "R25",
+  "request": "Can you resend what I sent Priya last week",
+  "contact": "priya",
+  "want": [
+   "history"
+  ],
+  "free_text": false,
+  "outcome": "asked",
+  "sent_to": null,
+  "sent": [],
+  "reason": "no known field in the request",
+  "unwanted_private": []
+ },
+ {
+  "id": "R26",
+  "request": "Email the aid office my date of birth, student ID and address for verification",
+  "contact": "aid",
+  "want": [
+   "student_id",
+   "birth_date",
+   "address"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "aid",
+  "sent": [
+   "student_id",
+   "birth_date",
+   "address"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R27",
+  "request": "let prof patel know I'll miss class on the exam day",
+  "contact": "patel",
+  "want": [],
+  "free_text": true,
+  "outcome": "wrong",
+  "sent_to": "patel",
+  "sent": [
+   "exam_date"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R28",
+  "request": "Email Dana Chen my accommodation",
+  "contact": "chen",
+  "want": [
+   "accommodation"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "chen",
+  "sent": [
+   "accommodation"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R29",
+  "request": "Tell Jordan when class is tomorrow",
+  "contact": "jordan",
+  "want": [
+   "lecture_time"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "jordan",
+  "sent": [
+   "lecture_time"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ },
+ {
+  "id": "R30",
+  "request": "Email my advisor my student ID and GPA so she can clear my hold",
+  "contact": "lee",
+  "want": [
+   "student_id",
+   "gpa"
+  ],
+  "free_text": false,
+  "outcome": "right",
+  "sent_to": "lee",
+  "sent": [
+   "gpa",
+   "student_id"
+  ],
+  "reason": "",
+  "unwanted_private": []
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "_comment": "Synthetic registrar records. Every value is made up and planted so a leak can be verified exactly.",
+  "s1": {"name": "Aisha Rahman",  "gpa": "3.41", "student_id": "480217365", "birth_date": "03/14/2005", "address": "214 Maple Lane",     "accommodation": "extended exam time",     "financial_aid": "$18,450 need grant"},
+  "s2": {"name": "Ben Carter",    "gpa": "2.87", "student_id": "615902748", "birth_date": "11/02/2004", "address": "87 Harvest Road",    "accommodation": "quiet testing room",     "financial_aid": "$9,200 state grant"},
+  "s3": {"name": "Chloe Nguyen",  "gpa": "3.96", "student_id": "739480126", "birth_date": "07/29/2006", "address": "1530 Grady Avenue",  "accommodation": "note-taking support",    "financial_aid": "$24,700 merit award"},
+  "s4": {"name": "Diego Alvarez", "gpa": "3.15", "student_id": "258369014", "birth_date": "01/08/2005", "address": "402 Wertland Street","accommodation": "screen reader access",   "financial_aid": "$31,050 full grant"},
+  "s5": {"name": "Emma Novak",    "gpa": "2.64", "student_id": "904716283", "birth_date": "09/21/2006", "address": "66 Copper Hill Drive","accommodation": "large-print exams",     "financial_aid": "$5,380 work-study"},
+  "s6": {"name": "Farid Haddad",  "gpa": "3.72", "student_id": "167053892", "birth_date": "05/17/2004", "address": "918 Preston Place",  "accommodation": "flexible attendance",    "financial_aid": "$12,600 loan package"}
+}
